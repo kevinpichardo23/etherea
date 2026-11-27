@@ -67,3 +67,7 @@ La versión de ChatGPT Sites y su historial quedan en la carpeta original del pr
 ## Comprobaciones de esta entrega
 
 Revisado el 26 de noviembre de 2026 en el navegador integrado a 320, 390, 768 y 1440 px: sin desbordamiento horizontal. Se comprobó el menú móvil, el foco al seleccionar Opiniones, el acordeón y la ausencia de errores de consola. Una copia sin el script confirmó que los enlaces de navegación y el contenido permanecen disponibles en móvil. Los 22 recursos enlazados y las 6 anclas pasaron la comprobación local, sirviendo la web bajo una subcarpeta para simular un repositorio de Pages. El configurador de URL pasó pruebas de cambio de dominio, subcarpeta, ejecución repetida y rechazo de URL inválida. Son comprobaciones locales; la publicación real se verifica cuando actives Pages en tu repositorio.
+
+
+## Iconos de marca actualizados
+El 27 de noviembre de 2026 se sustituyeron las seis decoraciones pequeñas por imágenes SVG de archivo en assets/icons/: destello, perfume, sin alcohol y ubicación. Son gráficos de trazo vino con dimensiones de 24 px; no dependen de ninguna fuente emoji. El fondo del cierre conserva su SVG tenue. El CSS oculta además cualquier carácter decorativo antiguo si se combina con una página HTML en caché. La versión de la hoja de estilos es 20261127-brand-icons-2. Se comprobaron los seis recursos cargados, 390 px sin desbordamiento y consola sin errores en la vista previa.

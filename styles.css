@@ -393,3 +393,14 @@ body.at-footer .whatsapp-float { opacity: 0; pointer-events: none; visibility: h
 /* SVG decorations retain CSS color on iOS without invoking the emoji font. */
 .decoration-mark { display: block; width: 1em; height: 1em; }
 .contact-flower .decoration-mark { width: 100%; height: 100%; }
+
+/* Decorative icons are image files, never emoji glyphs. The zero text size also
+   suppresses a stale text decoration if an older HTML page loads this CSS. */
+.little-star, .facts p > span {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; flex: 0 0 24px; line-height: 0; font-size: 0 !important;
+}
+.little-star > .brand-icon, .facts p > span > .brand-icon {
+  display: block; width: 100%; height: 100%; object-fit: contain;
+}
+.hero-copy .eyebrow .little-star { margin-top: 0; }
