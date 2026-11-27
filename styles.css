@@ -29,7 +29,7 @@ p { max-width: 65ch; }
 section, .hero-copy, .fragrances, .essence-copy { min-width: 0; }
 .eyebrow, .small-note { font-size: .875rem; font-weight: 600; letter-spacing: .16em; line-height: 1.7; }
 .eyebrow { color: var(--wine); }
-.little-star { font-size: 25px; font-weight: 400; line-height: 1; }
+.little-star { display: inline-block; flex-shrink: 0; font-size: 25px; font-weight: 400; line-height: 1; }
 .skip-link { position: fixed; top: -100px; left: 16px; z-index: 20; padding: 12px; background: var(--wine); color: white; }
 .skip-link:focus { top: 16px; }
 
@@ -132,7 +132,7 @@ section, .hero-copy, .fragrances, .essence-copy { min-width: 0; }
 .instagram-handle { display: flex; flex-direction: column; gap: 6px; align-items: center; width: fit-content; min-height: 44px; margin: 26px auto 0; font-size: .875rem; color: #e0caca; }
 .instagram-label { font-size: .875rem; letter-spacing: .12em; }
 .contact a:focus-visible { outline-color: var(--paper); }
-.contact-flower { position: absolute; z-index: -1; right: -65px; bottom: -135px; font-size: 480px; color: #ffffff06; line-height: 1; pointer-events: none; }
+.contact-flower { width: 1em; height: 1em; opacity: .055; position: absolute; z-index: -1; right: -65px; bottom: -135px; font-size: 480px; color: var(--paper); line-height: 1; pointer-events: none; }
 footer { padding: 42px var(--gutter) max(24px, env(safe-area-inset-bottom)); }
 .footer-top { display: flex; gap: 30px; align-items: center; padding-bottom: 30px; }
 .footer-brand { flex-shrink: 0; }
@@ -389,3 +389,7 @@ body.at-footer .whatsapp-float { opacity: 0; pointer-events: none; visibility: h
   .contact { color: #332e29; background: white; }
   .contact h2, .contact .eyebrow, .contact > p:not(.eyebrow), .instagram-handle { color: #332e29; }
 }
+
+/* SVG decorations retain CSS color on iOS without invoking the emoji font. */
+.decoration-mark { display: block; width: 1em; height: 1em; }
+.contact-flower .decoration-mark { width: 100%; height: 100%; }
